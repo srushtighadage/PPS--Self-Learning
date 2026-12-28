@@ -17,16 +17,12 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 
 ## 📁 Repository Structure
 
-- `ASSIGNMENT 1.pdf` - Assignment 1 Report
-- `ASSIGNMENT 2.pdf` - Assignment 2 Report
-- `ASSIGNMENT 3.pdf` - Assignment 3 Report
-- `assignment1_a.c` - Syntax Error Fixing
-- `assignment1_b.c` - Logical Error Fixing
-- `assignment1_c.c` - Infinite Loop Fixing
+- `README.md` - Project Documentation
+- `assignment1_a.c` - Syntax Error Fixing (missing ; and &)
+- `assignment1_b.c` - Logical Error Fixing (= vs ==)
+- `assignment1_c.c` - Infinite Loop Fixing (count++ → count--)
 - `assignment2.c` - Basic File I/O (Write & Read)
 - `assignment3.c` - Multiple Student Records Handling via Loops
-- `README.md` - Project Documentation
-
 
 ## ▶️ How to Run
 

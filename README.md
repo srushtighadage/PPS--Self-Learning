@@ -23,7 +23,7 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 - `assignment1_c.c` - Infinite Loop Fixing (count++ → count--)
 - `assignment2.c` - Basic File I/O (Write & Read)
 - `assignment3.c` - Multiple Student Records Handling via Loops
-
+- `assignment5.c` - AI-Commented Version of Assignment 3
 ## ▶️ How to Run
 
 Compile Assignment 2:

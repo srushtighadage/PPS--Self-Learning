@@ -7,13 +7,13 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 
 ## 🧑‍🎓 Student Details
 
-- **Student Name:** [Your Full Name]
-- **Roll Number / PRN:** [Your Roll Number]
+- **Student Name:** SRUSHTI DHONDIRAM GHADAGE
+- **Roll Number:** 26
 - **Course Name:** Programming Through Problem Solving (PPS)
-- **Branch / Department:** [Your Branch]
-- **Division / Batch:** [Your Division]
+- **Branch / Department:** CSE
+- **Division / Batch:** A
 - **Academic Year:** 2026-2027
-- **GitHub:** [Your GitHub Profile Link]
+- **GitHub:**https://github.com/srushtighadage
 
 ## 📁 Repository Structure
 
